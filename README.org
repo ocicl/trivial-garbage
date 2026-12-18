@@ -6,7 +6,7 @@ Common Lisp programming language.
 
 |---------+------------------------------------------------------------|
 | source  | git:https://github.com/trivial-garbage/trivial-garbage.git |
-| commit  | f0663f7                                                    |
+| commit  | 888b2d6                                                    |
 | systems | trivial-garbage                                            |
 |---------+------------------------------------------------------------|
   
