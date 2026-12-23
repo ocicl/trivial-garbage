@@ -11,7 +11,7 @@ https://github.com/trivial-garbage/trivial-garbage/pull/31 is merged.
 
 |---------+------------------------------------------------------------|
 | source  | git:https://github.com/trivial-garbage/trivial-garbage.git |
-| commit  | 0000000                                                    |
+| commit  | 888b2d6                                                    |
 | systems | trivial-garbage                                            |
 |---------+------------------------------------------------------------|
   
